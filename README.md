@@ -76,3 +76,26 @@ Through this project, I gained practical experience in:
 ## Disclaimer
 
 This project was conducted for educational purposes in a controlled environment. The analysis does not establish that any observed traffic is malicious without further investigation.
+
+## Project Screenshots
+
+### 1. DNS Analysis
+![DNS Analysis](screenshots/dns-analysis-answer.png)
+
+### 2. TCP Three-Way Handshake
+![TCP SYN Analysis](screenshots/tcp-syn-analysis.png)
+
+### 3. TCP Stream Analysis
+![TCP Stream Analysis](screenshots/tcp-stream-analysis.png)
+
+### 4. UDP Traffic Analysis
+![UDP Analysis](screenshots/udp-traffic-analysis.png)
+
+### 5. QUIC Handshake Analysis
+![QUIC Analysis](screenshots/quic-handshake-analysis.png)
+
+### 6. ARP Request Analysis
+![ARP Request](screenshots/arp-request-analysis.png)
+
+### 7. ARP Reply Analysis
+![ARP Reply](screenshots/arp-reply-analysis.png)
